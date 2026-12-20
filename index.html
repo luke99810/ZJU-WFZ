@@ -47,9 +47,9 @@
                         <p><strong>Identity:</strong>班长、浙大工院AI Club社长、ICLR会议审稿人、《Scientific Reports》审稿人</p>
                     </div>
                     <div class="contact"></div><br>
-                    <p><strong>核心技能:</strong> Python、Typescript、JavaScript、MySQL、Pytorch、React、Tensorflow、Transformer、 LangChain / LangGraph、SFT/LoRA、RAG、Docker、 FastAPI、K8s</p>
-                    <p><strong>职业目标:</strong> 逐渐成长为一名具备系统架构能力与创新产品思维复合能力的Agent全栈工程师</p>
-                    <p><strong>擅长领域:</strong> 不断摸索培养中...</p>
+                    <p><strong>核心技能:</strong> 运筹优化（MILP / VRP / 调度与选址 / 库存优化 / 时空网络建模）、仿真与决策系统（离散事件仿真 / 策略回放与对照实验 / 指标口径设计）、机器学习（ETA 预测 / 需求预测 GBDT·LSTM / 强化学习基础 / 因果推断与归因分析）、AI 工程（PyTorch / Transformer / Prompt Engineering / LangChain / RAG / LLM Agent 工程 Tauri·React）、开发工具（Python / Java / JavaScript / TypeScript / FastAPI / React 18 / Vite 5 / Ant Design 5 / Docker / SQL·ODPS）</p>
+                    <p><strong>职业目标:</strong> 履约系统智能决策算法工程师——以运筹优化为内核、机器学习与工程落地为双翼，聚焦运力配置、网络规划与动态调度，为每一次履约决策提供可验证、可解释、可持续的解决方案</p>
+                    <p><strong>擅长领域:</strong> 物流与供应链智能决策：将订单、运力、时间和成本等业务约束转化为可求解、可比较的模型与实验，从订单时间链与反事实对照中定位履约瓶颈</p>
                 </div>
                 <div class="profile-photo">
                     <img src="photo.jpg" alt="个人照片" onerror="this.src='https://via.placeholder.com/180x240?text=Your+Photo'">
@@ -66,6 +66,43 @@
                 </div>
                 <div class="edu-item">
                     <p class="edu-time">2021.09 - 2025.06  <strong>   吉林大学（985）</strong>-机械与航空航天工程学院-工业工程(1/60) </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 实习经历 -->
+        <section class="section">
+            <h2 class="section-title">实习经历 Internships</h2>
+            <div class="experience-list">
+                <div class="exp-item">
+                    <p class="exp-time">2026.09 - 2026.12</p>
+                    <p class="exp-position"><strong>算法工程师实习（外卖智能调度）</strong> 熊猫外卖 HungryPanda</p>
+                    <p class="exp-desc">
+                        <strong>仿真平台设计与开发：</strong>建设 Java 仿真引擎与 Python 管理平台，统一实验配置、任务运行、地图回放与 11 项指标口径；在测试环境完成 80 单、24 名骑手、270 帧的成对运行验证，并构建覆盖 9 个国家的 6 类决策前行为模型，54 个候选模型中 43 个通过初筛、51 个完成训练，覆盖 52.79 万条阶段样本；引入运营特征后，接单至实际出餐的测试 RMSE 在 FR、CA、KR 降低超过 40%，US 降低 27.7%，骑手响应测试 AUC 最高达 0.94。<br>
+                        <strong>动态增量 PDVRP 建模与优化：</strong>提出联合决定订单归属、取送顺序与暂不分配的路线模型，统一容量、出餐等待、时间窗、在途任务与冻结前缀约束；完成 2,201 条订单快照、6,725 条候选记录的真实输入核查；在 72 个案例 × 8 种方法共 1,728 次离线求解中，增量邻域搜索在全部 12 个规模×预算组合优于最远插入，平均总耗时降低 23.4%、等餐时间降低约 52%。<br>
+                        <strong>自营成本预测与转三方决策建模：</strong>以配送时间重叠重定义单飞标签，将单飞率由 40.7% 修正为 21.7%，基于 32 城 1,670 名骑手的 40,970 单与 12 维决策前特征，训练单飞概率、持单时长、基配、小费四组件逐单预测模型，测试集单飞 Brier 0.141、ECE 0.062，基配 WAPE 14.8%，持单时长 MAE 0.188 小时；以三组件岭回归在 42,014 单样本上估计自营成本并与三方费用逐单比较，在 1,376 单双方案回放中模拟节省 $3,875、占基线 24.1%，其中 172 单转三方、1,204 单保留自营，并识别出差额主要来自渠道整体价差而非排序能力；三方合单概率模型测试集 AUC 0.915、ECE 0.022。<br>
+                        <strong>履约归因分析与AI体系建设：</strong>基于 React/Tauri/Python 搭建调度分析工作台，沉淀配送指标、费用分项、跨报表对账与 ODPS 查询等可复用 Skill/MCP 工具，历史报告口径复现误差低于 1%、工作簿验收 84 项检查；沿订单时间链完成曼哈顿、皇后区、悉尼、洛杉矶等城市派单归因，在洛杉矶 1,245 单中筛出 15 个定向案例；建立“长期高补＋短期流动”骑手分层规则，在皇后区形成 70 名待复核对象并交付 3 份 DataWorks 滚动 SQL。
+                    </p>
+                </div>
+                <div class="exp-item">
+                    <p class="exp-time">2026.07 - 2026.09</p>
+                    <p class="exp-position"><strong>AI应用全栈开发工程师</strong> 迷境智塔——硅谷海归团队千万级融资Agent初创公司</p>
+                    <p class="exp-desc">
+                        <strong>平台功能完善：</strong>负责 OpenHex的Agent 平台核心功能的开发迭代，完成微信iLink Bot接入、支付宝支付链路及会员体系、联系人 CRM表单、子 Agent、会话级 MCP 与自定义 MCP slug、新手任务体系、多模型接入和等功能实现。<br>
+                        <strong>数据大盘开发：</strong>进行Admin后台整体优化，新增人群包和任务管理模块，设计Admin 数据大盘监控指标体系，全局考虑用户和Agent监测、留存与转化、邀请用户、兑换码等核心板块，并构建数据问答 Agent实现自然语言查询数据降低使用门槛。<br>
+                        <strong>FDE业务交付：</strong>将 OpenHex 平台的 Agent 能力部署至第三方业务场景，交付两个客户项目——星途 LumiPath跨境全链路服务独立站矩阵实现AI 顾问 Agent集成；同济校友会 AI 助手纯前端SDK接入，采用RAG检索校友活动信息并支持卡片推送MCP。<br>
+                        <strong>微信小程序开发：</strong>独立在两天内完成活动专属小程序开发，前端基于 Taro + React + TypeScript，接入 Node.js 后端，通过 Drizzle ORM + PostgreSQL 管理数据，利用 Redis Pub/Sub 实现OpenHex Agent 流式消息实时推送。<br>
+                        <strong>产品测试运营与修复：</strong>负责上线后的测试、运营与缺陷修复，定位并修复支付面停摆、充值链路QPS 源头治理、消费端静默丢回复、兑换码显示失效、Agent 重复自我介绍、微信小程序跳转和复制失败等线上问题，并参与 CI 稳定性治理。
+                    </p>
+                </div>
+                <div class="exp-item">
+                    <p class="exp-time">2025.06 - 2025.09</p>
+                    <p class="exp-position"><strong>海外电商物流分析</strong> 快手日常实习生-KSIB-E-Commerce</p>
+                    <p class="exp-desc">
+                        <strong>物流数据产品建设：</strong>主导物流BI看板的需求梳理与功能迭代，推动数据监控体系搭建，撰写培训文档，使数据查询效率提升约50%；结合SQL查询及异常订单轨迹数据分析，支持业务决策。<br>
+                        <strong>W2D模式落地与流程标准化：</strong>负责海外多家物流商的W2D模式对接，制定首尾程交接SOP，运用规则引擎与AI Robot的智能监测异常包裹，累计处理异常包裹超12,000件，推动揽收效率与认赔流程优化。<br>
+                        <strong>物流合规与ROI分析：</strong>主导新主体CTe开票改造项目，协同财务/法务完成开票流程；利用数据分析物流商价卡，结合AI辅助预测模型输出分单策略优化方案，提升ROI分析效率。
+                    </p>
                 </div>
             </div>
         </section>
@@ -370,33 +407,6 @@
                     <p class="project-tech"><strong>项目内容：</strong><br>• 专为 Windows 平台设计的轻量级桌面锁屏防护工具，临时离开工位时一键锁屏并保持后台训练 / 渲染任务持续运行，兼顾隐私安全管控与程序连续运行需求，适合办公防泄密、临时托管、自习室占位等高频使用场景。<br>• 基于 tkinter + Win32 API + ctypes 实现全局全屏遮罩 + 底层系统钩子，pystray 接入系统托盘支持一键锁屏 / 改密 / 退出，hashlib + SHA-256 加密存储密码（无明文留存），PyInstaller 打包为单文件 EXE。<br>• 屏蔽 Win 键、Alt+Tab、Alt+F4、Esc 等系统级快捷操作，仅密码解锁可解除；配置持久化生效，重启设备后密码与设置依旧保留，单文件 < 15MB，低配置 Windows 设备也能流畅运行。</p>
                     <p class="project-tech">
                         <strong>链接：</strong><a href="https://github.com/luke99810/Safe_Lock" target="_blank" rel="noopener noreferrer">[Github]</a>
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 实习经历 -->
-        <section class="section">
-            <h2 class="section-title">实习经历 Internships</h2>
-            <div class="experience-list">
-                                <div class="exp-item">
-                    <p class="exp-time">2026.07 - 2026.09</p>
-                    <p class="exp-position"><strong>AI应用全栈开发工程师</strong> 迷境智塔——硅谷海归团队千万级融资Agent初创公司</p>
-                    <p class="exp-desc">
-                        <strong>平台功能完善：</strong>负责 OpenHex的Agent 平台核心功能的开发迭代，完成微信iLink Bot接入、支付宝支付链路及会员体系、联系人 CRM表单、子 Agent、会话级 MCP 与自定义 MCP slug、新手任务体系、多模型接入和等功能实现。<br>
-                        <strong>数据大盘开发：</strong>进行Admin后台整体优化，新增人群包和任务管理模块，设计Admin 数据大盘监控指标体系，全局考虑用户和Agent监测、留存与转化、邀请用户、兑换码等核心板块，并构建数据问答 Agent实现自然语言查询数据降低使用门槛。<br>
-                        <strong>FDE业务交付：</strong>将 OpenHex 平台的 Agent 能力部署至第三方业务场景，交付两个客户项目——星途 LumiPath跨境全链路服务独立站矩阵实现AI 顾问 Agent集成；同济校友会 AI 助手纯前端SDK接入，采用RAG检索校友活动信息并支持卡片推送MCP。<br>
-                        <strong>微信小程序开发：</strong>独立在两天内完成活动专属小程序开发，前端基于 Taro + React + TypeScript，接入 Node.js 后端，通过 Drizzle ORM + PostgreSQL 管理数据，利用 Redis Pub/Sub 实现OpenHex Agent 流式消息实时推送。<br>
-                        <strong>产品测试运营与修复：</strong>负责上线后的测试、运营与缺陷修复，定位并修复支付面停摆、充值链路QPS 源头治理、消费端静默丢回复、兑换码显示失效、Agent 重复自我介绍、微信小程序跳转和复制失败等线上问题，并参与 CI 稳定性治理。
-                    </p>
-                </div>
-<div class="exp-item">
-                    <p class="exp-time">2025.06 - 2025.09</p>
-                    <p class="exp-position"><strong>海外电商物流分析</strong> 快手日常实习生-KSIB-E-Commerce</p>
-                    <p class="exp-desc">
-                        <strong>物流数据产品建设：</strong>主导物流BI看板的需求梳理与功能迭代，推动数据监控体系搭建，撰写培训文档，使数据查询效率提升约50%；结合SQL查询及异常订单轨迹数据分析，支持业务决策。<br>
-                        <strong>W2D模式落地与流程标准化：</strong>负责海外多家物流商的W2D模式对接，制定首尾程交接SOP，运用规则引擎与AI Robot的智能监测异常包裹，累计处理异常包裹超12,000件，推动揽收效率与认赔流程优化。<br>
-                        <strong>物流合规与ROI分析：</strong>主导新主体CTe开票改造项目，协同财务/法务完成开票流程；利用数据分析物流商价卡，结合AI辅助预测模型输出分单策略优化方案，提升ROI分析效率。
                     </p>
                 </div>
             </div>
